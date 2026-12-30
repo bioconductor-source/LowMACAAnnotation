@@ -1,0 +1,8 @@
+{
+  "filename": "LowMACAAnnotation_0.99.3.tar.gz",
+  "maintainer": "Stefano de Pretis <ste.depo@gmail.com>, Giorgio Melloni <melloni.giorgio@gmail.com>",
+  "package": "LowMACAAnnotation",
+  "source_ver": "src/contrib/LowMACAAnnotation_0.99.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/LowMACAAnnotation_0.99.3.tar.gz",
+  "version": "0.99.3"
+}
